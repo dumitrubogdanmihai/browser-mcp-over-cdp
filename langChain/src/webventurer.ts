@@ -30,7 +30,7 @@ const AgentState = Annotation.Root({
 import { loadMcpTools } from '@langchain/mcp-adapters';
 
 
-let model : any = new ChatOpenAI({model: "gpt-4o-mini"});
+let model : any = new ChatOpenAI({model: "gpt-5"});
 
 const initBrowserMcpClient = async () => {
   const stdioClient = new Client({
